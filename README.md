@@ -3,7 +3,7 @@
 # Spatial Node Theory · Published Papers Index (11 Papers)
 
 **作者 / Author：** Ccai-yunhao / 蔡云豪
-**机构 / Affiliation：** 郓城云联星技物联网科技有限责任公司（Yuncheng Yunlianxingji IoT Technology Co., Ltd.）
+**身份 / Status：** 独立研究者（Independent Researcher）。全部论文均为作者本人独立创作（由 AI 辅助完成文字工作），著作权归蔡云豪个人所有，与任何公司无关。
 **联系方式 / Contact：** yunhao12a@outlook.com / 190665521@qq.com
 
 ---
